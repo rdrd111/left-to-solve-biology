@@ -1,0 +1,3 @@
+'AGlob.Entry.RealTube.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AGlob.Entry.RealTube.isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AGlob.Entry.global_from_tubes' depends on axioms: [propext, Classical.choice, Quot.sound]
