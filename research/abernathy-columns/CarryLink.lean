@@ -93,7 +93,7 @@ theorem reprs.advance_ok {vs : List V} {d : Family} (h : reprs vs d)
         Multiset.map_map]
     rfl
   have add (l t : List V) : cols (l ++ t) = cols l + cols t := by
-    rw [cols]
+    rw [cols,← Multiset.coe_add,Multiset.map_add]
     rfl
   rw [reprs,advance,add,axes_ok,hc,m,add_comm]
   exact (Fast.Bundle.sum_map (p.image d) (activeBox (p.out d))).symm
