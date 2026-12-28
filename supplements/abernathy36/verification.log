@@ -1,0 +1,49 @@
+/dev/shm/Check.lean:51:4: warning: This simp argument is unused:
+  Matrix.of_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_succ, Fin.sum_univ_zero, Matrix.det_succ_row_zero, Matrix.submatrix_apply,
+    Matrix.charmatrix_apply, Matrix.diagonal_apply, Fin.succAbove, Matrix.det_unique]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/dev/shm/Check.lean:55:26: warning: This simp argument is unused:
+  coeff_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_C, coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/dev/shm/Check.lean:55:35: warning: This simp argument is unused:
+  coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_X, coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/dev/shm/Check.lean:57:26: warning: This simp argument is unused:
+  coeff_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_C, coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/dev/shm/Check.lean:57:35: warning: This simp argument is unused:
+  coeff_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_X, coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/dev/shm/Check.lean:59:26: warning: This simp argument is unused:
+  coeff_X
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_C, coeff_X_pow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'AAS.Threshold.closed_at_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AAS.Threshold.N0_bounds36' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	3m34.328s
+user	2m55.447s
+sys	0m8.916s
